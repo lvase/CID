@@ -1,0 +1,27 @@
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % git init
+Initialized empty Git repository in /Users/vaselazarev/Desktop/college/4th year/Summer Semester/Continuous Integration and Delivery/Aud:Labs 1/.git/
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % nano README.md
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        Aud:Labs 1.code-workspace
+        README.md
+        solutions/
+
+nothing added to commit but untracked files present (use "git add" to track)
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % git add README.md 
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % git status -s
+A  README.md
+?? "Aud:Labs 1.code-workspace"
+?? solutions/
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % git commit -m "Initial commit"
+[main (root-commit) 03092dd] Initial commit
+ 1 file changed, 3 insertions(+)
+ create mode 100644 README.md
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % git log --oneline
+03092dd (HEAD -> main) Initial commit
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % 

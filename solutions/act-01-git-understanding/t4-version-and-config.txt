@@ -1,0 +1,16 @@
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % git --version
+git version 2.39.5 (Apple Git-154)
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % git config --global user.name "lvase"
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % git config --global user.email "vase.lazarev2@gmail.com"
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % git config --list   
+credential.helper=osxkeychain
+init.defaultbranch=main
+user.name=lvase
+user.email=vase.lazarev2@gmail.com
+core.repositoryformatversion=0
+core.filemode=true
+core.bare=false
+core.logallrefupdates=true
+core.ignorecase=true
+core.precomposeunicode=true
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % 
