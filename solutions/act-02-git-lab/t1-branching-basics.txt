@@ -1,0 +1,84 @@
+#created txt file
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % git --version
+git version 2.39.5 (Apple Git-154)
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % pwd
+/Users/vaselazarev/Desktop/college/4th year/Summer Semester/Continuous Integration and Delivery/Aud:Labs 1
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % ls
+Aud:Labs 1.code-workspace       README.md
+fileToStage.txt                 solutions
+vaselazarev@Vases-MacBook-Air Aud:Labs 1 % cd solutions 
+vaselazarev@Vases-MacBook-Air solutions % ls
+act-01-git-understanding        act-02-git-lab
+vaselazarev@Vases-MacBook-Air solutions % cd act-02-git-lab 
+vaselazarev@Vases-MacBook-Air act-02-git-lab % nano t1-branching-basics.txt
+vaselazarev@Vases-MacBook-Air act-02-git-lab % git branch
+* main
+vaselazarev@Vases-MacBook-Air act-02-git-lab % ls 
+t1-branching-basics.txt t3-merge.txt
+vaselazarev@Vases-MacBook-Air act-02-git-lab % git add t3-merge.txt     
+vaselazarev@Vases-MacBook-Air act-02-git-lab % git commit -m "commit on the master branch"
+[main a12419b] commit on the master branch
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 solutions/act-02-git-lab/t3-merge.txt
+vaselazarev@Vases-MacBook-Air act-02-git-lab % git branch newBranch
+vaselazarev@Vases-MacBook-Air act-02-git-lab % git branch   
+* main
+  newBranch
+vaselazarev@Vases-MacBook-Air act-02-git-lab % git checkout newBranch
+M       solutions/act-01-git-understanding/t9-undo.txt
+Switched to branch 'newBranch'
+vaselazarev@Vases-MacBook-Air act-02-git-lab % git branch
+  main
+* newBranch
+vaselazarev@Vases-MacBook-Air act-02-git-lab % git status
+On branch newBranch
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   ../act-01-git-understanding/t9-undo.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../../fileToStage.txt
+        t1-branching-basics.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+vaselazarev@Vases-MacBook-Air act-02-git-lab % git add .
+vaselazarev@Vases-MacBook-Air act-02-git-lab % git status
+On branch newBranch
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   t1-branching-basics.txt
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   ../act-01-git-understanding/t9-undo.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../../fileToStage.txt
+
+vaselazarev@Vases-MacBook-Air act-02-git-lab % git commit -m "initial commit on the new branch"
+[newBranch e7f1401] initial commit on the new branch
+ 1 file changed, 1 insertion(+)
+ create mode 100644 solutions/act-02-git-lab/t1-branching-basics.txt
+vaselazarev@Vases-MacBook-Air act-02-git-lab % git status
+On branch newBranch
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   ../act-01-git-understanding/t9-undo.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../../fileToStage.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+vaselazarev@Vases-MacBook-Air act-02-git-lab % git branch   
+  main
+* newBranch
+vaselazarev@Vases-MacBook-Air act-02-git-lab % git checkout main
+M       solutions/act-01-git-understanding/t9-undo.txt
+Switched to branch 'main'
+vaselazarev@Vases-MacBook-Air act-02-git-lab % 
